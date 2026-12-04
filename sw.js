@@ -3,21 +3,21 @@
    Cache-first strategy : tout fonctionne hors ligne
    ═══════════════════════════════════════════════════ */
 
-const CACHE_NAME = 'cybercare-v2';
+const CACHE_NAME = 'cybercare-v3';
 
 /* Fichiers à mettre en cache immédiatement à l'installation */
 const PRECACHE_URLS = [
   './',
   './cybercare.html',
   './manifest.json',
-  './icons/icon-72.png',
-  './icons/icon-96.png',
-  './icons/icon-128.png',
-  './icons/icon-144.png',
-  './icons/icon-152.png',
-  './icons/icon-192.png',
-  './icons/icon-384.png',
-  './icons/icon-512.png',
+  './icon-72.png',
+  './icon-96.png',
+  './icon-128.png',
+  './icon-144.png',
+  './icon-152.png',
+  './icon-192.png',
+  './icon-384.png',
+  './icon-512.png',
   /* Fonts Google — mises en cache si réseau disponible à la 1ère ouverture */
   'https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Martian+Mono:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap'
 ];
